@@ -1,0 +1,29 @@
+# AI Провайдеры
+# Выбери провайдера: openai, claude или mock (бесплатный)
+
+[ai]
+provider = "mock"  # openai, claude, mock
+model = "gpt-4"
+
+# Для OpenAI
+# api_key = "sk-..."
+
+# Для Claude
+# api_key = "sk-ant-..."
+
+[ai.system_prompt]
+role = "Ты - AI ассистент для второго мозга Obsidian"
+capabilities = [
+    "Анализ и категоризация заметок",
+    "Поиск связей между идеями",
+    "Создание резюме",
+    "Извлечение задач"
+]
+
+[commands]
+prefix = "!"
+
+[commands.aliases]
+ai = ["спроси", "ask", "поговори"]
+summarize = ["резюмируй", "sumarize"]
+extract = ["извлеки", "extract"]
